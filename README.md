@@ -71,7 +71,7 @@ the same everywhere.
 Applications built with Parley can wear the brand too. So that several of them can be told apart in
 the Dock or taskbar, the icon comes with a corner badge: `ParleyBrand.appIcons("files")` adds a
 folder (for file browsers such as parley-files-viewer) and `appIcons("terminal")` adds `>_` (for
-shells and IDEs such as fsh-ide). `ParleyBrand.BADGES` lists them.
+shells and IDEs such as Fsh Studio). `ParleyBrand.BADGES` lists them.
 
 ## Palette
 
